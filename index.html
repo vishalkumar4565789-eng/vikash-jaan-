@@ -3,264 +3,226 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Trending with MUNAAF</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<title>Trade With Vikas</title>
 
 <style>
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:'Poppins',sans-serif;
-}
-
+*{margin:0;padding:0;box-sizing:border-box}
 body{
-background:#050816;
-color:#fff;
-overflow-x:hidden;
+background:#08090d;
+color:white;
+font-family:Arial,sans-serif;
 }
-
-.hero{
-min-height:100vh;
+.ticker{
 display:flex;
-justify-content:center;
-align-items:center;
-padding:40px 8%;
-position:relative;
-background:
-radial-gradient(circle at top right,#00ff9d20,transparent 35%),
-radial-gradient(circle at bottom left,#3b82f620,transparent 35%),
-#050816;
+justify-content:space-around;
+padding:13px 5px;
+background:#11131a;
+color:#36db91;
+font-size:12px;
 }
-
-.hero::before{
-content:'';
-position:absolute;
-width:350px;
-height:350px;
-background:#00ff9d;
-filter:blur(180px);
-opacity:.15;
-top:-80px;
-right:-100px;
-}
-
-.hero-content{
-max-width:1200px;
-width:100%;
-display:grid;
-grid-template-columns:1fr 1fr;
-gap:60px;
-align-items:center;
-}
-
-.badge{
-display:inline-block;
-padding:10px 18px;
-background:rgba(255,255,255,.08);
-border:1px solid rgba(255,255,255,.1);
-backdrop-filter:blur(10px);
-border-radius:50px;
-font-size:14px;
-color:#00ff9d;
-margin-bottom:25px;
-}
-
-h1{
-font-size:64px;
-line-height:1.1;
-margin-bottom:20px;
-}
-
-.highlight{
-background:linear-gradient(90deg,#00ff9d,#38bdf8);
--webkit-background-clip:text;
--webkit-text-fill-color:transparent;
-}
-
-.hero p{
-font-size:18px;
-line-height:1.8;
-color:#b5bfd1;
-margin-bottom:30px;
-}
-
-.buttons{
-display:flex;
-gap:15px;
-flex-wrap:wrap;
-}
-
-.btn{
-padding:16px 30px;
-border-radius:12px;
-text-decoration:none;
-font-weight:600;
-transition:.3s;
-}
-
-.primary{
-background:linear-gradient(90deg,#00ff9d,#00d084);
-color:#000;
-}
-
-.secondary{
-border:1px solid rgba(255,255,255,.15);
-background:rgba(255,255,255,.05);
-color:#fff;
-}
-
-.btn:hover{
-transform:translateY(-4px);
-}
-
-.stats{
-display:flex;
-gap:30px;
-margin-top:40px;
-flex-wrap:wrap;
-}
-
-.stat h2{
-color:#00ff9d;
-font-size:32px;
-}
-
-.stat p{
-margin-top:5px;
-font-size:14px;
-color:#a5afc1;
-}
-
-.card{
-background:rgba(255,255,255,.06);
-backdrop-filter:blur(15px);
-border:1px solid rgba(255,255,255,.08);
-padding:30px;
-border-radius:25px;
-box-shadow:0 0 30px rgba(0,255,157,.08);
-}
-
-.card h3{
-margin-bottom:20px;
-color:#00ff9d;
-}
-
-.list{
-display:flex;
-flex-direction:column;
-gap:15px;
-}
-
-.list div{
-padding:15px;
-background:rgba(255,255,255,.04);
-border-radius:12px;
-}
-
-.live{
-margin-top:25px;
-padding:18px;
-background:linear-gradient(90deg,#00ff9d20,#38bdf820);
-border-radius:15px;
-border:1px solid rgba(255,255,255,.08);
-}
-
-@media(max-width:900px){
-.hero-content{
-grid-template-columns:1fr;
+.container{
+max-width:650px;
+margin:auto;
+padding:30px 20px;
 text-align:center;
 }
-
-.buttons{
+.logo{
+margin-bottom:18px;
+display:flex;
 justify-content:center;
+align-items:center;
 }
-
-.stats{
-justify-content:center;
+.logo img{
+width:110px;
+height:110px;
+object-fit:cover;
+border-radius:50%;
+border:2px solid #f5c65d;
+box-shadow:0 0 18px rgba(245, 198, 93, 0.35);
 }
-
 h1{
-font-size:42px;
+font-family:Georgia,serif;
+color:#f5c65d;
+font-size:38px;
+line-height:1.1;
+text-shadow:0 0 15px #b78a36;
+margin-bottom:18px;
 }
+.subtitle{font-size:14px;font-weight:bold}
+.description{
+color:#aaa;
+font-size:12px;
+line-height:1.7;
+margin:18px 0;
+}
+.telegram{
+display:block;
+max-width:380px;
+margin:20px auto;
+padding:16px;
+border-radius:40px;
+background:linear-gradient(90deg,#08b9ee,#0876bd);
+color:white;
+text-decoration:none;
+font-weight:bold;
+box-shadow:0 0 20px #008acb66;
+}
+.note{font-size:11px;color:#f5c65d}
+.features{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:12px;
+margin-top:30px;
+}
+.feature{
+background:#11141b;
+border:1px solid #292d35;
+padding:18px 12px;
+border-radius:12px;
+text-align:left;
+}
+.feature h3{
+color:#f5c65d;
+font-size:13px;
+margin-bottom:7px;
+}
+.feature p{font-size:11px;color:#aaa}
+.bottom{
+display:flex;
+justify-content:space-around;
+gap:10px;
+margin:30px 0;
+font-size:13px;
+font-weight:bold;
+}
+.bottom small{
+display:block;
+color:#aaa;
+font-size:9px;
+margin-top:6px;
+}
+.disclaimer{
+color:#999;
+font-size:10px;
+line-height:1.6;
+margin-top:25px;
+}
+.footer{
+margin-top:40px;
+font-size:11px;
+color:#aaa;
+}
+.footer strong{color:#f5c65d}
+@media(max-width:450px){
+h1{font-size:31px}
+.container{padding:25px 15px}
+.logo img{width:95px;height:95px}
 }
 </style>
 </head>
 
 <body>
 
-<section class="hero">
-
-<div class="hero-content">
-
-<div>
-
-<div class="badge">
-🚀 India's Fast Growing Trading Community
+<div class="ticker">
+<span>NIFTY 50 ▲</span>
+<span>BANKNIFTY ▲</span>
+<span>FINNIFTY ▲</span>
+<span>SENSEX ▲</span>
 </div>
 
-<h1>
-Trade Smarter With
-<span class="highlight">MUNAAF</span>
-</h1>
+<div class="container">
 
-<p>
-Get daily stock market insights, trending stocks, breakout opportunities,
-swing trading ideas, intraday setups and risk management strategies
-from experienced traders.
+<div class="logo">
+<img src="https://i.ibb.co/C5W6VxWS/Q-pp3-Cv9e9-Gpcy1-DZo-At-Bs-ZMz-J-1-Ou-KFr-YJHYBT-YLD-D8-S4-P5h-BPa6-9r8l9-FA-OLa-TZe1-Cn-Bx-JUqu-SGNOO5-RNa4.jpg" alt="Trade With Gautam Logo">
+</div>
+
+<h1>TRADE WITH<br> Vikas</h1>
+
+<p class="subtitle">
+Master The Smart Money Concepts & Pure Price Action.
 </p>
 
-<div class="buttons">
-<a href="https://t.me/+guLvlUgEjtNmZTQ1" class="btn primary">
-Join Telegram
+<p class="description">
+मार्केट को समझें, सही Entry, Target और Stoploss
+के साथ अपनी Trading Knowledge को बेहतर बनाएं।
+</p>
+
+<a class="telegram"
+href="https://t.me/+o0mJLPaDDB1iMjll"
+target="_blank">
+✈ JOIN VIP TELEGRAM NOW
 </a>
+
+<p class="note">
+★ Free Entry • Please review risks before joining
+</p>
+
+<div class="features">
+
+<div class="feature">
+<h3>📊 Pre-Market Levels</h3>
+<p>Daily Market Preparation</p>
 </div>
 
-<div class="stats">
-
-<div class="stat">
-<h2>10K+</h2>
-<p>Active Traders</p>
+<div class="feature">
+<h3>🛡 Risk-Reward</h3>
+<p>Risk Management Basics</p>
 </div>
 
-<div class="stat">
-<h2>500+</h2>
-<p>Market Updates</p>
+<div class="feature">
+<h3>⚡ Live Analysis</h3>
+<p>Nifty & BankNifty</p>
 </div>
 
-<div class="stat">
-<h2>95%</h2>
-<p>Community Satisfaction</p>
-</div>
-
-</div>
-
-</div>
-
-<div class="card">
-
-<h3>📈 What You'll Get</h3>
-
-<div class="list">
-<div>🔥 Trending Stocks Daily</div>
-<div>📊 Technical Analysis</div>
-<div>💰 Swing Trading Ideas</div>
-<div>⚡ Intraday Setups</div>
-<div>🛡️ Risk Management</div>
-<div>🎯 Trading Psychology</div>
-</div>
-
-<div class="live">
-<b>LIVE MARKET EDGE</b><br>
-Daily actionable insights delivered directly to our community.
+<div class="feature">
+<h3>🟡 Mindset & Risk</h3>
+<p>Disciplined Trading</p>
 </div>
 
 </div>
 
+<div class="bottom">
+<div>
+Market Learning
+<small>EDUCATIONAL FOCUS</small>
+</div>
+<div>
+Risk First
+<small>LEARN BEFORE TRADING</small>
+</div>
+<div>
+Community
+<small>PEER LEARNING</small>
+</div>
 </div>
 
-</section>
+<p class="disclaimer">
+Disclaimer: This website provides educational information
+only and does not provide investment advice or guaranteed
+returns. Trading involves market risk. Please do your own
+research before making financial decisions.
+</p>
 
+<div class="footer">
+Crafted & Managed by <strong>Ai ads AGENCY</strong>
+</div>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1674562614222176');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1674562614222176&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+</div>
 </body>
 </html>
