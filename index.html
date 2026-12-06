@@ -23,13 +23,14 @@
         button { width: 100%; color: white; border: none; padding: 16px; font-size: 18px; font-weight: bold; border-radius: 8px; cursor: pointer; margin-top: 15px; }
         .whatsapp-btn { background-color: #25d366; }
         .whatsapp-btn:hover { background-color: #20ba5a; }
-        .pay-btn { background-color: #007bff; text-decoration: none; display: block; text-align: center; margin-bottom: 25px; }
-        .pay-btn:hover { background-color: #0056b3; }
         .nested-options { margin-top: 5px; background: #fdfdfd; padding: 10px; border-left: 3px solid #25d366; border-radius: 4px; }
         .nested-radio { display: flex; align-items: center; gap: 8px; cursor: pointer; margin: 6px 0; font-size: 14px; color: #333; }
         .nested-radio input { width: 18px; height: 18px; accent-color: #25d366; }
-        .payment-box { margin-top: 25px; padding: 15px; background-color: #e8f4fd; border: 1px solid #b8daff; border-radius: 8px; text-align: center; }
-        .payment-box p { color: #004085; font-size: 16px; margin: 0 0 15px 0; font-weight: bold; }
+        .payment-section { margin-top: 25px; padding: 20px; background-color: #f8f9fa; border: 2px dashed #007bff; border-radius: 8px; text-align: center; }
+        .payment-section h3 { color: #007bff; margin-top: 0; }
+        .qr-wrapper { margin: 15px auto; padding: 10px; background: white; display: inline-block; border-radius: 6px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .qr-wrapper img { display: block; max-width: 180px; height: auto; }
+        .upi-text { font-weight: bold; color: #333; margin-top: 10px; font-size: 15px; }
     </style>
 </head>
 <body>
@@ -57,7 +58,7 @@
 
         <!-- Service 1: Combo -->
         <div class="service-card">
-            <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=400&q=80" alt="Full Home Combo" class="service-image">
+            <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=400&q=80" alt="Full Home Combo" class="service-image">
             <div class="service-info">
                 <h4>룸 डीप क्लीनिंग (कॉम्बो)</h4>
                 <p class="price">₹1499</p>
@@ -70,7 +71,7 @@
 
         <!-- Service 2: Bathroom Options -->
         <div class="service-card">
-            <img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=400&q=80" alt="Bathroom Deep Cleaning" class="service-image">
+            <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=400&q=80" alt="Bathroom Deep Cleaning" class="service-image">
             <div class="service-info">
                 <h4>बाथरूम डीप क्लीनिंग</h4>
                 <p class="price">विकल्प चुनें</p>
@@ -104,7 +105,7 @@
 
         <!-- Service 4: Washroom -->
         <div class="service-card">
-            <img src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&w=400&q=80" alt="Washroom Cleaning" class="service-image">
+            <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=400&q=80" alt="Washroom Cleaning" class="service-image">
             <div class="service-info">
                 <h4>वॉशरूम क्लीनिंग</h4>
                 <p class="price">₹399</p>
@@ -117,7 +118,7 @@
 
         <!-- Service 5: Water Tank -->
         <div class="service-card">
-            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=400&q=80" alt="Water Tank Cleaning" class="service-image">
+            <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=400&q=80" alt="Water Tank Cleaning" class="service-image">
             <div class="service-info">
                 <h4>वाटर टैंक डीप क्लीनिंग</h4>
                 <p class="price">क्षमता चुनें</p>
@@ -139,10 +140,15 @@
             </div>
         </div>
 
-        <!-- Interactive Payment Box -->
-        <div class="payment-box">
-            <p>बुकिंग कन्फर्म करने के लिए ₹100 का एडवांस पेमेंट करें:</p>
-            <a href="upi://pay?pa=YOUR_UPI_ID&pn=GorakhpurProCleaners&am=100&cu=INR&tn=AdvanceBooking" class="pay-btn whatsapp-btn">₹100 यहाँ Pay करें</a>
+        <!-- Integrated Payment QR Section -->
+        <div class="payment-section">
+            <h3>एडवान्स पेमेंट</h3>
+            <p>बुकिंग कन्फर्म करने के लिए नीचे दिए गए QR कोड को किसी भी UPI ऐप (GPay, PhonePe, Paytm) से स्कैन करके ₹100 का भुगतान करें:</p>
+            <div class="qr-wrapper">
+                <!-- Placeholder QR representing the UPI payment request -->
+                <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=upi://pay?pa=merchant@upi&pn=CleaningService&am=100&cu=INR" alt="Payment QR Code">
+            </div>
+            <div class="upi-text">या अपनी UPI ID: merchant@upi पर पेमेंट करें</div>
         </div>
 
         <button type="button" class="whatsapp-btn" onclick="submitToWhatsApp()">WhatsApp पर बुकिंग भेजें</button>
@@ -182,7 +188,7 @@
             finalServiceDetails = `वाटर टैंक डीप क्लीनिंग (${tankOption})`;
         }
 
-        const businessNumber = "919236418033"; // यहाँ अपना WhatsApp नंबर ज़रूर डालें
+        const businessNumber = "91YOUR_NUMBER_HERE"; // यहाँ अपना WhatsApp नंबर ज़रूर डालें
 
         const message = `नमस्ते, मैंने ₹100 एडवांस पे कर दिया है। मेरी सर्विस बुक कर दें।%0A%0A*नाम:* ${customerData.name}%0A*मोबाइल:* ${customerData.phone}%0A*पता:* ${customerData.address}%0A*चुनी गई सेवा:* ${finalServiceDetails}`;
 
