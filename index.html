@@ -23,14 +23,12 @@
         button { width: 100%; color: white; border: none; padding: 16px; font-size: 18px; font-weight: bold; border-radius: 8px; cursor: pointer; margin-top: 15px; }
         .whatsapp-btn { background-color: #25d366; }
         .whatsapp-btn:hover { background-color: #20ba5a; }
+        .pay-btn { background-color: #5f6368; text-decoration: none; display: block; text-align: center; padding: 15px; border-radius: 8px; font-weight: bold; color: white; margin-top: 15px; }
+        .pay-btn:hover { background-color: #3c4043; }
         .nested-options { margin-top: 5px; background: #fdfdfd; padding: 10px; border-left: 3px solid #25d366; border-radius: 4px; }
         .nested-radio { display: flex; align-items: center; gap: 8px; cursor: pointer; margin: 6px 0; font-size: 14px; color: #333; }
         .nested-radio input { width: 18px; height: 18px; accent-color: #25d366; }
-        .payment-section { margin-top: 25px; padding: 20px; background-color: #f8f9fa; border: 2px dashed #007bff; border-radius: 8px; text-align: center; }
-        .payment-section h3 { color: #007bff; margin-top: 0; }
-        .qr-wrapper { margin: 15px auto; padding: 10px; background: white; display: inline-block; border-radius: 6px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
-        .qr-wrapper img { display: block; max-width: 180px; height: auto; }
-        .upi-text { font-weight: bold; color: #333; margin-top: 10px; font-size: 15px; }
+        .payment-section { margin-top: 25px; padding: 15px; background-color: #f1f3f4; border: 1px solid #dadce0; border-radius: 8px; text-align: center; }
     </style>
 </head>
 <body>
@@ -60,12 +58,12 @@
         <div class="service-card">
             <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=400&q=80" alt="Full Home Combo" class="service-image">
             <div class="service-info">
-                <h4>룸 डीप क्लीनिंग (कॉम्बो)</h4>
+                <h4>रूम डीप क्लीनिंग (कॉम्बो)</h4>
                 <p class="price">₹1499</p>
                 <p class="details">बेडरूम, किचन और बाथरूम की संपूर्ण डीप क्लीनिंग。</p>
             </div>
             <div class="radio-select">
-                <input type="radio" name="service" value="룸 डीप क्लीनिंग (बेडरूम + किचन + बाथरूम कॉम्बो)" checked>
+                <input type="radio" name="service" value="रूम डीप क्लीनिंग (बेडरूम + किचन + बाथरूम कॉम्बो)" checked>
             </div>
         </div>
 
@@ -140,15 +138,10 @@
             </div>
         </div>
 
-        <!-- Integrated Payment QR Section -->
+        <!-- Direct Google Pay Button -->
         <div class="payment-section">
-            <h3>एडवान्स पेमेंट</h3>
-            <p>बुकिंग कन्फर्म करने के लिए नीचे दिए गए QR कोड को किसी भी UPI ऐप (GPay, PhonePe, Paytm) से स्कैन करके ₹100 का भुगतान करें:</p>
-            <div class="qr-wrapper">
-                <!-- Placeholder QR representing the UPI payment request -->
-                <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=upi://pay?pa=merchant@upi&pn=CleaningService&am=100&cu=INR" alt="Payment QR Code">
-            </div>
-            <div class="upi-text">या अपनी UPI ID: merchant@upi पर पेमेंट करें</div>
+            <p style="margin: 0 0 10px 0; font-weight: bold; color: #333;">बुकिंग कन्फर्म करने के लिए ₹100 का एडवांस पेमेंट करें:</p>
+            <a href="gpay://pay?pa=YOUR_UPI_ID&pn=ServiceName&am=100&cu=INR&tn=AdvanceBooking" class="pay-btn">Google Pay से ₹100 Pay करें</a>
         </div>
 
         <button type="button" class="whatsapp-btn" onclick="submitToWhatsApp()">WhatsApp पर बुकिंग भेजें</button>
@@ -164,7 +157,7 @@
         const address = document.getElementById('address').value;
 
         if (!name || !phone || !address) {
-            alert('कृपया सभी जानकारी भरें।');
+            alert('कृपया सभी जानकारी भरें。');
             return;
         }
 
