@@ -140,8 +140,8 @@
 
         <!-- Direct Google Pay Button -->
         <div class="payment-section">
-            <p style="margin: 0 0 10px 0; font-weight: bold; color: #333;">बुकिंग कन्फर्म करने के लिए ₹100 का एडवांस पेमेंट करें:</p>
-            <a href="gpay://pay?pa=vishalkumar0004ji-2@oksbi=ServiceName&am=100&cu=INR&tn=AdvanceBooking" class="pay-btn">Google Pay से ₹100 Pay करें</a>
+            <p style="margin: 0 0 10px 0; font-weight: bold; color: #333;">बुकिंग कन्फर्म करने के लिए ₹199 का एडवांस पेमेंट करें:</p>
+            <a href="gpay://pay?pa=vishalkumar0004ji-2@oksbi=ServiceName&am=100&cu=INR&tn=AdvanceBooking" class="pay-btn">Google Pay से ₹199 Pay करें</a>
         </div>
 
         <button type="button" class="whatsapp-btn" onclick="submitToWhatsApp()">WhatsApp पर बुकिंग भेजें</button>
@@ -183,7 +183,7 @@
 
         const businessNumber = "919236418033"; // यहाँ अपना WhatsApp नंबर ज़रूर डालें
 
-        const message = `नमस्ते, मैंने ₹100 एडवांस पे कर दिया है। मेरी सर्विस बुक कर दें।%0A%0A*नाम:* ${customerData.name}%0A*मोबाइल:* ${customerData.phone}%0A*पता:* ${customerData.address}%0A*चुनी गई सेवा:* ${finalServiceDetails}`;
+        const message = `नमस्ते, मैंने ₹199 एडवांस पे कर दिया है। मेरी सर्विस बुक कर दें।%0A%0A*नाम:* ${customerData.name}%0A*मोबाइल:* ${customerData.phone}%0A*पता:* ${customerData.address}%0A*चुनी गई सेवा:* ${finalServiceDetails}`;
 
         const whatsappURL = `https://wa.me/${businessNumber}?text=${message}`;
         window.location.href = whatsappURL;
