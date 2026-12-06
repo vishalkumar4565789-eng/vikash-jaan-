@@ -55,22 +55,22 @@
     <div id="step2" class="step">
         <p style="text-align: center; color: #555; font-size: 18px; margin-bottom: 20px; font-weight: bold;">अपनी सेवा चुनें</p>
 
-        <!-- Service 1 -->
+        <!-- Service 1: Combo -->
         <div class="service-card">
-            <img src="https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=300&q=80" alt="Bedroom Deep Cleaning" class="service-image">
+            <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=400&q=80" alt="Full Home Combo" class="service-image">
             <div class="service-info">
                 <h4>룸 डीप क्लीनिंग (कॉम्बो)</h4>
                 <p class="price">₹1499</p>
                 <p class="details">बेडरूम, किचन और बाथरूम की संपूर्ण डीप क्लीनिंग。</p>
             </div>
             <div class="radio-select">
-                <input type="radio" name="service" value="रूम डीप क्लीनिंग (बेडरूम + किचन + बाथरूम कॉम्बो)" checked>
+                <input type="radio" name="service" value="룸 डीप क्लीनिंग (बेडरूम + किचन + बाथरूम कॉम्बो)" checked>
             </div>
         </div>
 
-        <!-- Service 2 -->
+        <!-- Service 2: Bathroom Options -->
         <div class="service-card">
-            <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=300&q=80" alt="Bathroom Deep Cleaning" class="service-image">
+            <img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=400&q=80" alt="Bathroom Deep Cleaning" class="service-image">
             <div class="service-info">
                 <h4>बाथरूम डीप क्लीनिंग</h4>
                 <p class="price">विकल्प चुनें</p>
@@ -89,9 +89,9 @@
             </div>
         </div>
 
-        <!-- Service 3 -->
+        <!-- Service 3: Kitchen -->
         <div class="service-card">
-            <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=300&q=80" alt="Kitchen Cleaning" class="service-image">
+            <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=400&q=80" alt="Kitchen Cleaning" class="service-image">
             <div class="service-info">
                 <h4>किचन डीप क्लीनिंग</h4>
                 <p class="price">₹2199 से शुरू</p>
@@ -102,9 +102,9 @@
             </div>
         </div>
 
-        <!-- Service 4 -->
+        <!-- Service 4: Washroom -->
         <div class="service-card">
-            <img src="https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?auto=format&fit=crop&w=300&q=80" alt="Washroom Cleaning" class="service-image">
+            <img src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&w=400&q=80" alt="Washroom Cleaning" class="service-image">
             <div class="service-info">
                 <h4>वॉशरूम क्लीनिंग</h4>
                 <p class="price">₹399</p>
@@ -115,9 +115,9 @@
             </div>
         </div>
 
-        <!-- Service 5 -->
+        <!-- Service 5: Water Tank -->
         <div class="service-card">
-            <img src="https://images.unsplash.com/photo-1581094794329-c8112a76dd12?auto=format&fit=crop&w=300&q=80" alt="Water Tank Cleaning" class="service-image">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=400&q=80" alt="Water Tank Cleaning" class="service-image">
             <div class="service-info">
                 <h4>वाटर टैंक डीप क्लीनिंग</h4>
                 <p class="price">क्षमता चुनें</p>
@@ -142,7 +142,6 @@
         <!-- Interactive Payment Box -->
         <div class="payment-box">
             <p>बुकिंग कन्फर्म करने के लिए ₹100 का एडवांस पेमेंट करें:</p>
-            <!-- Replace YOUR_UPI_ID with actual VPA (e.g. merchant@okhdfcbank) -->
             <a href="upi://pay?pa=YOUR_UPI_ID&pn=GorakhpurProCleaners&am=100&cu=INR&tn=AdvanceBooking" class="pay-btn whatsapp-btn">₹100 यहाँ Pay करें</a>
         </div>
 
@@ -183,7 +182,7 @@
             finalServiceDetails = `वाटर टैंक डीप क्लीनिंग (${tankOption})`;
         }
 
-        const businessNumber = "919226418033"; // यहाँ अपना WhatsApp नंबर ज़रूर डालें
+        const businessNumber = "919236418033"; // यहाँ अपना WhatsApp नंबर ज़रूर डालें
 
         const message = `नमस्ते, मैंने ₹100 एडवांस पे कर दिया है। मेरी सर्विस बुक कर दें।%0A%0A*नाम:* ${customerData.name}%0A*मोबाइल:* ${customerData.phone}%0A*पता:* ${customerData.address}%0A*चुनी गई सेवा:* ${finalServiceDetails}`;
 
