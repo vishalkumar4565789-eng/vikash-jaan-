@@ -60,7 +60,7 @@
             <div class="service-info">
                 <h4>रूम डीप क्लीनिंग (कॉम्बो)</h4>
                 <p class="price">₹1499</p>
-                <p class="details">बेडरूम, किचन और बाथरूम की संपूर्ण डीप क्लीनिंग。</p>
+                <p class="details">बेडरूम, वॉशरूम और बाथरूम की संपूर्ण डीप क्लीनिंग。</p>
             </div>
             <div class="radio-select">
                 <input type="radio" name="service" value="रूम डीप क्लीनिंग (बेडरूम + किचन + बाथरूम कॉम्बो)" checked>
@@ -94,7 +94,7 @@
             <div class="service-info">
                 <h4>किचन डीप क्लीनिंग</h4>
                 <p class="price">₹2199 से शुरू</p>
-                <p class="details">चिमनी ग्रीसिंग, कैबिनेट वाइप-आउट, स्टोव और टाइल्स की सफाई。</p>
+                <p class="details">चिमनी ग्रीसिंग, कैबिनेट वाइप-आउट, स्टोव और टाइल्स की सफाई सैनिटाइजेशन。</p>
             </div>
             <div class="radio-select">
                 <input type="radio" name="service" value="किचन डीप क्लीनिंग">
@@ -141,7 +141,7 @@
         <!-- Direct Google Pay Button -->
         <div class="payment-section">
             <p style="margin: 0 0 10px 0; font-weight: bold; color: #333;">बुकिंग कन्फर्म करने के लिए ₹100 का एडवांस पेमेंट करें:</p>
-            <a href="gpay://pay?pa=YOUR_UPI_ID&pn=ServiceName&am=100&cu=INR&tn=AdvanceBooking" class="pay-btn">Google Pay से ₹100 Pay करें</a>
+            <a href="gpay://pay?pa=vishalkumar0004ji-2@oksbi=ServiceName&am=100&cu=INR&tn=AdvanceBooking" class="pay-btn">Google Pay से ₹100 Pay करें</a>
         </div>
 
         <button type="button" class="whatsapp-btn" onclick="submitToWhatsApp()">WhatsApp पर बुकिंग भेजें</button>
@@ -181,7 +181,7 @@
             finalServiceDetails = `वाटर टैंक डीप क्लीनिंग (${tankOption})`;
         }
 
-        const businessNumber = "91YOUR_NUMBER_HERE"; // यहाँ अपना WhatsApp नंबर ज़रूर डालें
+        const businessNumber = "919236418033"; // यहाँ अपना WhatsApp नंबर ज़रूर डालें
 
         const message = `नमस्ते, मैंने ₹100 एडवांस पे कर दिया है। मेरी सर्विस बुक कर दें।%0A%0A*नाम:* ${customerData.name}%0A*मोबाइल:* ${customerData.phone}%0A*पता:* ${customerData.address}%0A*चुनी गई सेवा:* ${finalServiceDetails}`;
 
