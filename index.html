@@ -46,6 +46,9 @@
         .nested-options { margin-top: 10px; background: #fdfdfd; padding: 10px; border-left: 3px solid #25d366; border-radius: 4px; }
         .nested-radio { display: flex; align-items: center; gap: 8px; cursor: pointer; margin: 6px 0; font-size: 14px; color: #333; }
         .nested-radio input { width: 18px; height: 18px; accent-color: #25d366; }
+        .payment-notice {
+            margin-top: 20px; padding: 12px; background-color: #fff3cd; border: 1px solid #ffeeba; color: #856404; font-size: 15px; border-radius: 6px; text-align: center; font-weight: bold;
+        }
     </style>
 </head>
 <body>
@@ -77,26 +80,26 @@
             <div class="service-info">
                 <h4>रूम डीप क्लीनिंग (कॉम्बो)</h4>
                 <p class="price">₹1499</p>
-                <p class="details">बेडरूम, किचन और बाथरूम की संपूर्ण डीप क्लीनिंग।</p>
+                <p class="details">बेड룸, किचन और बाथरूम की संपूर्ण डीप क्लीनिंग。</p>
             </div>
             <div class="radio-select">
-                <input type="radio" name="service" value="रूम डीप क्लीनिंग (बे + किच + बाथ कॉम्बो)" checked>
+                <input type="radio" name="service" value="रूम डीप क्लीनिंग (बेडरूम + किचन + बाथरूम कॉम्बो)" checked>
             </div>
         </div>
 
         <!-- Service 2: Bathroom & Washroom Options -->
         <div class="service-card">
-            <img src="https://images.unsplash.com/photo-1585552033914-84d303df3301?auto=format&fit=crop&w=300&q=80" alt="Bathroom Deep Cleaning" class="service-image">
+            <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=300&q=80" alt="Bathroom Deep Cleaning" class="service-image">
             <div class="service-info">
                 <h4>बाथरूम डीप क्लीनिंग</h4>
                 <p class="price">विकल्प चुनें</p>
-                <p class="details">टाइल स्क्रबिंग, कमोड सैनिटाइजेशन और ग्लास क्लीनिंग।</p>
+                <p class="details">टाइल स्क्रबिंग, कमोड सैनिटाइजेशन और ग्लास क्लीनिंग。</p>
                 <div class="nested-options">
                     <label class="nested-radio">
-                        <input type="radio" name="bw_option" value="केवल बाथरूम (₹499)" checked> केवल बाथरूम - ₹499
+                        <input type="radio" name="bw_option" value="केवल बाथरूम - ₹499" checked> केवल बाथरूम - ₹499
                     </label>
                     <label class="nested-radio">
-                        <input type="radio" name="bw_option" value="बाथरूम + वॉशरूम (₹700)"> बाथरूम + वॉशरूम (दोनों) - ₹700
+                        <input type="radio" name="bw_option" value="बाथरूम + वॉशरूम (दोनों) - ₹700"> बाथरूम + वॉशरूम (दोनों) - ₹700
                     </label>
                 </div>
             </div>
@@ -140,19 +143,23 @@
                 <p class="details">पानी की टंकी की आंतरिक सफाई और कीटाणुशोधन。</p>
                 <div class="nested-options">
                     <label class="nested-radio">
-                        <input type="radio" name="tank_option" value="500 लीटर टैंक (₹500)" checked> 500 लीटर तक - ₹500
+                        <input type="radio" name="tank_option" value="500 लीटर टैंक - ₹500" checked> 500 लीटर तक - ₹500
                     </label>
                     <label class="nested-radio">
-                        <input type="radio" name="tank_option" value="1000 लीटर टैंक (₹700)"> 1000 लीटर तक - ₹700
+                        <input type="radio" name="tank_option" value="1000 लीटर टैंक - ₹700"> 1000 लीटर तक - ₹700
                     </label>
                     <label class="nested-radio">
-                        <input type="radio" name="tank_option" value="2000 लीटर टैंक (₹1000)"> 2000 लीटर तक - ₹1000
+                        <input type="radio" name="tank_option" value="2000 लीटर टैंक - ₹1000"> 2000 लीटर तक - ₹1000
                     </label>
                 </div>
             </div>
             <div class="radio-select">
                 <input type="radio" name="service" value="वाटर टैंक डीप क्लीनिंग">
             </div>
+        </div>
+
+        <div class="payment-notice">
+            सर, बुकिंग कन्फर्म करने के लिए ₹100 आपको पे करना पड़ेगा।
         </div>
 
         <button type="button" onclick="submitToWhatsApp()">WhatsApp पर बुक करें</button>
@@ -192,9 +199,9 @@
             finalServiceDetails = `वाटर टैंक डीप क्लीनिंग (${tankOption})`;
         }
 
-        const businessNumber = "919236418033"; // यहाँ अपना WhatsApp नंबर ज़रूर डालें
+        const businessNumber = "91YOUR_NUMBER_HERE"; // यहाँ अपना WhatsApp नंबर ज़रूर डालें
 
-        const message = `नमस्ते, मुझे सर्विस बुक करवानी है।%0A%0A*नाम:* ${customerData.name}%0A*मोबाइल:* ${customerData.phone}%0A*पता:* ${customerData.address}%0A*चुनी गई सेवा:* ${finalServiceDetails}`;
+        const message = `नमस्ते, मुझे सर्विस बुक करवानी है।%0A%0A*नाम:* ${customerData.name}%0A*मोबाइल:* ${customerData.phone}%0A*पता:* ${customerData.address}%0A*चुनी गई सेवा:* ${finalServiceDetails}%0A%0A*नोट:* सर, बुकिंग कन्फर्म करने के लिए ₹100 आपको पे करना पड़ेगा।`;
 
         const whatsappURL = `https://wa.me/${businessNumber}?text=${message}`;
         window.location.href = whatsappURL;
