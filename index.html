@@ -183,7 +183,7 @@
 
         const businessNumber = "919236418033"; // यहाँ अपना WhatsApp नंबर ज़रूर डालें
 
-        const message = `नमस्ते, मैंने ₹199 एडवांस पे कर दिया है। मेरी सर्विस बुक कर दें।%0A%0A*नाम:* ${customerData.name}%0A*मोबाइल:* ${customerData.phone}%0A*पता:* ${customerData.address}%0A*चुनी गई सेवा:* ${finalServiceDetails}`;
+        const message = `नमस्ते, बुकिंग कंफर्म करने के लिए 199 रुपये का एडवांस पेमेंट करना ज़रूरी है। इसके बाद ही आपकी सर्विस बुक की जाएगी।%0A%0A*नाम:* ${customerData.name}%0A*मोबाइल:* ${customerData.phone}%0A*पता:* ${customerData.address}%0A*चुनी गई सेवा:* ${finalServiceDetails}`;
 
         const whatsappURL = `https://wa.me/${businessNumber}?text=${message}`;
         window.location.href = whatsappURL;
